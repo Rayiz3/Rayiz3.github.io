@@ -17,7 +17,7 @@ show_tile: false
 <img src="https://img.shields.io/badge/supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white">
 <img src="https://img.shields.io/badge/fly.io-24175B?style=for-the-badge&logo=flydotio&logoColor=white">
 
-<a class="button icon" href="https://drive.google.com/file/d/1WGG6y6PThSKNljKQBIFQfmmZMRrdzhfu/view?usp=sharing">
+<a class="button icon" href="https://drive.google.com/file/d/12TG2LeOCmcH04yZt6DHjU-nb6Fwth2hv/view?usp=sharing">
   <img src="{{ 'assets/images/dev/7_ico.png' | absolute_url }}" alt="icon" class="btn-icon">
   뉴비(NewBe) v1.1.0 다운로드
 </a>

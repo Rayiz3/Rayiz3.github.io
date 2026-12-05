@@ -24,6 +24,28 @@ style: style2
 <!-- Two -->
 <section id="two" class="spotlights">
 	<section>
+		<a href="{{ 'post/dev/08-spatially-config.html' | absolute_url }}" class="image">
+			<img src="{% link assets/images/dev/thumb8.png %}" alt="" data-position="center center" />
+		</a>
+		<div class="content">
+			<div class="inner">
+				<header class="major">
+					<h3>Spatially Configurator</h3>
+					<p>2026.10 ~ 2026.11</p>
+				</header>
+				<div class="tag">
+					<span>#web</span>
+					<span>#mobile</span>
+					<span>#3D-web</span>
+				</div>
+				<p>여러분이 원하는 침구, 여기 있습니다. 실제 침구 제품을 방 안에 미리 놓아 볼 수 있는 비주얼 침구 CPQ 페이지입니다.</p>
+				<ul class="actions">
+					<li><a href="{{ 'post/dev/08-spatially-config.html' | absolute_url }}" class="button">더 보기</a></li>
+				</ul>
+			</div>
+		</div>
+	</section>
+	<section>
 		<a href="{{ "post/dev/07-newbe.html" | absolute_url }}" class="image">
 			<img src="{% link assets/images/dev/thumb7.png %}" alt="" data-position="center center" />
 		</a>
